@@ -1,0 +1,16 @@
+# Maven generated files
+target/
+
+# Eclipse generated files
+.metadata/
+
+# IntelliJ generated files
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Test reports
+test-output/
+allure-results/
